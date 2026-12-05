@@ -1,0 +1,82 @@
+:root {
+  /* ---------- Color tokens ---------- */
+  --color-page: #eaf4fa;
+  --color-page-deep: #dceef8;
+  --color-surface: #f8fcff;
+  --color-surface-blue: #dceef8;
+  --color-glass: rgba(255, 255, 255, 0.72);
+  --color-glass-strong: rgba(255, 255, 255, 0.9);
+  --color-text: #17324a;
+  --color-text-strong: #0f2537;
+  --color-muted: #60798d;
+  --color-border: rgba(70, 120, 155, 0.18);
+  --color-border-strong: rgba(70, 120, 155, 0.35);
+  --color-oxygen-rich: #e45d68;
+  --color-oxygen-rich-soft: #f7cdd1;
+  --color-oxygen-low: #397db8;
+  --color-oxygen-low-soft: #b9d6ea;
+  --color-electrical: #42c8e8;
+  --color-electrical-deep: #1c90b3;
+  --color-accent: #4d91b8;
+  --color-accent-deep: #2f6d90;
+  --color-success: #2f9e74;
+  --color-success-soft: #d4f0e4;
+  --color-warning: #c98a1a;
+  --color-warning-soft: #fbeed0;
+  --color-danger: #c9454f;
+  --color-danger-soft: #f8d7da;
+  --color-focus: #1f6fa3;
+
+  /* ---------- Typography ---------- */
+  --font-arabic: "Tajawal", "Segoe UI", "Noto Naskh Arabic", "Tahoma", "Arial", sans-serif;
+  --font-latin: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", "SFMono-Regular", monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.5rem;
+  --fs-hero: clamp(2.6rem, 7vw, 5rem);
+
+  --lh-tight: 1.25;
+  --lh-base: 1.65;
+
+  /* ---------- Spacing ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-soft: 0 16px 42px rgba(43, 91, 125, 0.1);
+  --shadow-card: 0 8px 26px rgba(43, 91, 125, 0.09);
+  --shadow-lift: 0 22px 54px rgba(43, 91, 125, 0.18);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+
+  /* ---------- Layout ---------- */
+  --content-max: 1200px;
+  --content-narrow: 820px;
+  --header-height: 68px;
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 260ms;
+  --dur-slow: 480ms;
+}

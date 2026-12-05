@@ -1,0 +1,19 @@
+{
+  "name": "heartverse",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "HEARTVERSE — An interactive virtual heart laboratory (educational).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.7",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}
